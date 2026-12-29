@@ -40,8 +40,8 @@ have all their positions sent to mt5 real time".
   portfolio heat and daily realized loss.
 - **V94.0 terminal updated**: masthead chip `DOCTRINE V153.6 · FLAT 2% RISK`; runtime
   sizing `riskUsd = bal * 0.02`; archived pre-2% allocation rows labelled honestly.
-- **New terminal sha256** `d61a661aa908198b16cb597df51f1a1a7028de03b7066a07888806b406376269`
-  · 3,834,000 bytes (the probe below verifies it).
+- **New terminal sha256** `d21da69a82041736327b708260520f01b2083b7852f775dcf5e1319c1bac440d`
+  · 3,833,400 bytes (the probe below verifies it).
 
 ## What V94.0 is
 

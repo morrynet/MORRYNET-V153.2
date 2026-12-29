@@ -1,12 +1,12 @@
 {
  "version": "V94.0-INTEGRITY-REPORT",
- "generatedAt": "2026-12-29T08:32:36+03:00",
+ "generatedAt": "2026-12-29T08:40:00+03:00",
  "wave": "V94.0 — THE UPGRADE CONTINUATION (MORRYNET V153.2 five-zone housekeeping) + V153.6 THE FLAT 2% RISK DECISION",
  "artifacts": [
   {
    "path": "MorryNet-Terminal-V94.0.html",
-   "bytes": 3834000,
-   "sha256": "d61a661aa908198b16cb597df51f1a1a7028de03b7066a07888806b406376269"
+   "bytes": 3833400,
+   "sha256": "d21da69a82041736327b708260520f01b2083b7852f775dcf5e1319c1bac440d"
   },
   {
    "path": "morrynet-v94.0-classic-patterns-playbook.json",
@@ -20,7 +20,7 @@
   "riskDecision": {
    "version": "V153.6",
    "rule": "flat 2% of CURRENT balance per position; NO per-combo / per-day risk gating; all qualified & allowed combos dispatch to MT5 in real time",
-   "staticRuntime": "supremeLotOf riskUsd = bal * 0.02 (0.01-lot floor, no ceiling)",
+   "staticRuntime": "supremeLotOf riskUsd = bal * 0.02 (0.01-lot floor, no ceiling); daily-loss displays say NO DAILY RISK CAP",
    "governor": "vetPosition keeps only unknown-symbol + combo-busy sanity; every other cap retired",
    "probe": "bun runtime probe PASS — clean/12-open/heat-breach all approved; combo-busy refused"
   },
