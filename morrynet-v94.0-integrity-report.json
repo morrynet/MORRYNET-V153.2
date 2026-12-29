@@ -11,7 +11,82 @@
   {
    "path": "morrynet-v94.0-classic-patterns-playbook.json",
    "bytes": 33831,
-   "sha256": "fbe723a4fc7afe58892b72b89db6d1b0e40e6fb33b6f1b81a1f19eb707439cfa"
+   "sha256": "fbe723a4fc7afe58d4823eb0113e793e657911863d40638f38bded52be88f278"
+  },
+  {
+   "path": "data/state.json",
+   "bytes": 36328,
+   "sha256": "83086108a5fe2bac1b84d61bfa1dcf1775f013a36caecf6978ce5af04bd10345"
+  },
+  {
+   "path": "data/ai-sync.json",
+   "bytes": 131440,
+   "sha256": "497c00e0464390b6e3c95013dc37ed61e70c920512153857d8a7ca430eadff06"
+  },
+  {
+   "path": "data/live.json",
+   "bytes": 741139,
+   "sha256": "2bff64af62ec686a45da63edf80fff275cbdc9f7b70db0c21e0d51d732b9c462"
+  },
+  {
+   "path": "data/rail.json",
+   "bytes": 60246,
+   "sha256": "e2e84fdc68e8bc62e2d706b8b77673223587436e38a8e6fa56a9d54b6ab7549c"
+  },
+  {
+   "path": "data/promotion.json",
+   "bytes": 72867,
+   "sha256": "ee813798483f611e875923ce419fb72f37c60af3e9a6e912bc170280f7d4c9d1"
+  },
+  {
+   "path": "data/ai-command.json",
+   "bytes": 15034,
+   "sha256": "1781a88ceee8767af4fc92e6fd9ffe3b20d52a9d839ba71b153a1be4f55c67ec"
+  },
+  {
+   "path": "data/ai-governance.json",
+   "bytes": 46710,
+   "sha256": "96025851c71bde60aabe77fca0fab2a7fc2d1e8ce343b14dec47ec738cd8c279"
+  },
+  {
+   "path": "data/ai-signals.json",
+   "bytes": 57875,
+   "sha256": "1f2f2f09efab92c1ef3b8500e21e8f3811c0902b7dadca3b1642dca8e80ca7a7"
+  },
+  {
+   "path": "data/card-ledger.json",
+   "bytes": 287067,
+   "sha256": "6fc6b323b302711ae878f0388a632e344cee945d2fc5efe2071a9e307509bef7"
+  },
+  {
+   "path": "data/confluence.json",
+   "bytes": 39997,
+   "sha256": "104df1a86988db6d68394e1f7b1776e612b50e015601b117ed7ddb162e79f8e7"
+  },
+  {
+   "path": "data/install-guide.json",
+   "bytes": 31191,
+   "sha256": "1d5250a3aee193d981af0eacafa8303f9b4e0904de459bd94592ddc3d90971a5"
+  },
+  {
+   "path": "data/mt5-keys.json",
+   "bytes": 22316,
+   "sha256": "63bfcf7fa3d0f53a095e9dc3faed4d77fb05327426a91a2fc46ffe6c8c6c0bc7"
+  },
+  {
+   "path": "data/neural.json",
+   "bytes": 1523647,
+   "sha256": "4aa804a33ea2c195ca3806fe5c0a09c75e61cb55d41583eb4f335f0c9ab485d9"
+  },
+  {
+   "path": "data/realtime.json",
+   "bytes": 42042,
+   "sha256": "9e365e8f3b41db5fa593cd18f5c23ac7144cb9f2935c8e3d3e3748e7e1930199"
+  },
+  {
+   "path": "data/pattern-dossier.json",
+   "bytes": 24849,
+   "sha256": "eed8b0a7d0e3dc3efe51b9c82f04a1179bd5470a9a275ffd32c5df970b9b0a94"
   }
  ],
  "checks": {
