@@ -1,102 +1,29 @@
 {
  "version": "V94.0-INTEGRITY-REPORT",
- "generatedAt": "2026-12-29T01:30:00+08:00",
- "wave": "V94.0 — THE UPGRADE CONTINUATION (MORRYNET V153.2 five-zone housekeeping)",
+ "generatedAt": "2026-12-29T08:32:36+03:00",
+ "wave": "V94.0 — THE UPGRADE CONTINUATION (MORRYNET V153.2 five-zone housekeeping) + V153.6 THE FLAT 2% RISK DECISION",
  "artifacts": [
   {
    "path": "MorryNet-Terminal-V94.0.html",
-   "bytes": 3833370,
-   "sha256": "b5e772d6ca5180f26fb49b226b3238b21fddc2d1ae366aa725f3a504c5856fb2"
+   "bytes": 3834000,
+   "sha256": "d61a661aa908198b16cb597df51f1a1a7028de03b7066a07888806b406376269"
   },
   {
    "path": "morrynet-v94.0-classic-patterns-playbook.json",
    "bytes": 30500,
    "sha256": "292256909594f54966cf872fc985dd88be5655818c7d8460769ef6133bf061b8"
-  },
-  {
-   "path": "data/ai-command.json",
-   "bytes": 17700,
-   "sha256": "10e51fab2f3d74c99255eddf14069f250e34422c66d43633fc58fbe45bba7440"
-  },
-  {
-   "path": "data/ai-governance.json",
-   "bytes": 61452,
-   "sha256": "9cbeb1e1800f4c97bd0ada6206083ecd861cb9419e12e2a0fe41ccec15293e21"
-  },
-  {
-   "path": "data/ai-signals.json",
-   "bytes": 70451,
-   "sha256": "42f55e746c69cb4976c95ed7ece0f499b3c8d2ddd412ee9aced2789eafa087ac"
-  },
-  {
-   "path": "data/ai-sync.json",
-   "bytes": 177470,
-   "sha256": "79b4a7b6bb3044badd9015ac64fd7e9becf71cfd8c68c1429d2bf6e851422f8c"
-  },
-  {
-   "path": "data/card-ledger.json",
-   "bytes": 322096,
-   "sha256": "3f87703511f3816ac9c8db1d385b930f5414df74baae65586c9e6e22d47996fa"
-  },
-  {
-   "path": "data/confluence.json",
-   "bytes": 51049,
-   "sha256": "c98ec9c324c8de8fcb6e351a694a85c94e6c9ff2bb19018b67650e883d479106"
-  },
-  {
-   "path": "data/install-guide.json",
-   "bytes": 34157,
-   "sha256": "786dd6c9719fdf8f24426582daf9eea3e371af6b2205ae95efc83622adf82966"
-  },
-  {
-   "path": "data/live.json",
-   "bytes": 1040991,
-   "sha256": "e1bbb569e354afabe8bd22a85d28a282b5b4cd1b97f5d0c5556d378442c35c45"
-  },
-  {
-   "path": "data/mt5-keys.json",
-   "bytes": 28807,
-   "sha256": "520c283b599f274fc95fc79e55009177006d06a0b1e489a5c9f24a8b023edc4b"
-  },
-  {
-   "path": "data/neural.json",
-   "bytes": 2130155,
-   "sha256": "4062dde77e411a03c78e2ed0a88ffbd61b5f670d126d4c0ec063b4179819ea6a"
-  },
-  {
-   "path": "data/pattern-dossier.json",
-   "bytes": 34238,
-   "sha256": "465dd9ff181392d900751dc84fc92299f02567d4cb37af9bce24d490a488a3ec"
-  },
-  {
-   "path": "data/promotion.json",
-   "bytes": 102046,
-   "sha256": "45c310074a68ccde9b31d626fa6d1053dd3b31af6fe0a5fc41358d086988d072"
-  },
-  {
-   "path": "data/rail.json",
-   "bytes": 84772,
-   "sha256": "734bde094ce366e0f5edd032bbbf1c142ad98b25a7db1abd697e3c8c1249c715"
-  },
-  {
-   "path": "data/realtime.json",
-   "bytes": 55398,
-   "sha256": "b2943b663e0704d4546f26da25bc801944fa370a2d2b3c47fc132ac3afb3e55a"
-  },
-  {
-   "path": "data/runs.json",
-   "bytes": 42345,
-   "sha256": "02e68debaf04a9924ecda97cc5e09188341c1d4c4df07a3b50ea6fab63ac8188"
-  },
-  {
-   "path": "data/state.json",
-   "bytes": 44865,
-   "sha256": "53821102f3aa05971fd24aeef5ee826730d2bdbb70376a39ded3675bab4d8534"
   }
  ],
  "checks": {
-  "inlineScriptBlocks": 1,
-  "syntaxCheck": "PASS (node --check on every inline script block)",
+  "inlineScriptBlocks": "2 executable + 1 JSON",
+  "syntaxCheck": "PASS (node --check on every inline script block; JSON parsed)",
+  "riskDecision": {
+   "version": "V153.6",
+   "rule": "flat 2% of CURRENT balance per position; NO per-combo / per-day risk gating; all qualified & allowed combos dispatch to MT5 in real time",
+   "staticRuntime": "supremeLotOf riskUsd = bal * 0.02 (0.01-lot floor, no ceiling)",
+   "governor": "vetPosition keeps only unknown-symbol + combo-busy sanity; every other cap retired",
+   "probe": "bun runtime probe PASS — clean/12-open/heat-breach all approved; combo-busy refused"
+  },
   "deadCodeScan": {
    "method": "function-level call-site count over the main console script (definition counts once)",
    "purged": [

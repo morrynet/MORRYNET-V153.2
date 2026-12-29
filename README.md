@@ -4,9 +4,10 @@ Created by the operator, filled by the V94.0 UPGRADE CONTINUATION job
 (2026-12-29 01:00 +08:00 · Job 538582 · MORRYNET V93.0 upgrade continuation).
 
 The chat sandbox was recycled: the Next.js source tree (`src/`) was not retained.
-What survived — and what this repo therefore carries — is the **verification core**;
-the full tree is documented in the chat bundle (`WORKSPACE-MANIFEST.md`, size +
-sha256 per source file of the V153.2 tree).
+What survived — and what this repo therefore carries — is the **chat-pushable core**:
+every artifact needed to download, verify, study and restore the terminal,
+documented file-by-file in `WORKSPACE-MANIFEST.md` (size + sha256 per source file
+of the V153.2 tree).
 
 ## TERMINAL DOWNLOAD PATH (the operator asked three times — here it is)
 
@@ -16,6 +17,31 @@ sha256 per source file of the V153.2 tree).
 
 All copies carry the same bytes, sha256-stamped in `morrynet-v94.0-integrity-report.json`.
 Probe the bundle any time: `bash monitor-terminal-integrity.sh` (next to the artifacts).
+
+## V153.6 — THE FLAT 2% RISK DECISION (2026-12-29)
+
+The operator's directive, verbatim: "change risk to flat 2% of balance per position
+no other gating of risk per combo or per day all qualified and allowed combos will
+have all their positions sent to mt5 real time".
+
+- **Risk per position** is a FLAT 2% of the CURRENT balance at the stop distance
+  (0.01-lot broker-minimum floor, NO lot ceiling) at every rail: `bridge.ts`,
+  `mcp-link.ts`, `client/local-bridge.ts` and the standalone terminal's
+  `supremeLotOf` runtime.
+- **NO per-combo and NO per-day risk gating**: `risk.ts` keeps only the
+  unknown-symbol + combo-busy sanity checks; `RISK_LIMITS` rides as retired legacy
+  reference (`dailyLossR: null`).
+- **The positional governor** drops the max-open / max-per-symbol book caps; only the
+  one-per-family dedupe remains (bookkeeping, never a risk cap).
+- **The money matrices** (`money.ts` · `backtest.ts` · `ai-governance.ts`) compound at
+  2%; RANK-6 allocates every line a flat 2% with the independent limits retired.
+- **Every qualified & allowed combo's positions dispatch to MT5 in real time** — the
+  risk governor approves at any concurrency, symbol count, correlation-group count,
+  portfolio heat and daily realized loss.
+- **V94.0 terminal updated**: masthead chip `DOCTRINE V153.6 · FLAT 2% RISK`; runtime
+  sizing `riskUsd = bal * 0.02`; archived pre-2% allocation rows labelled honestly.
+- **New terminal sha256** `d61a661aa908198b16cb597df51f1a1a7028de03b7066a07888806b406376269`
+  · 3,834,000 bytes (the probe below verifies it).
 
 ## What V94.0 is
 
@@ -44,11 +70,10 @@ Key heals (doctrine intact — V131 LIVE-ONLY, nothing stale is ever shown as li
 
 ## Classic patterns — the AI future-judgement base
 
-`morrynet-v94.0-classic-patterns-playbook.json` (chat bundle) — **27 classic patterns**,
-each with the complete recipe: optimum entry trigger (act only on the trigger close),
-protective stop placement (structural level + ATR buffer), target ladder (1.5R/2.5R/4R
-style), minRR floor, confirmation timeframes, AI judgement note, and empirical stats.
-Fused from:
+`morrynet-v94.0-classic-patterns-playbook.json` — **27 classic patterns**, each with the
+complete recipe: optimum entry trigger (act only on the trigger close), protective stop
+placement (structural level + ATR buffer), target ladder (1.5R/2.5R/4R style), minRR floor,
+confirmation timeframes, AI judgement note, and empirical stats. Fused from:
 
 - V115.0 playbook recipes (the a-priori doctrine, carried forward unchanged)
 - V109.0 backfill — 21 archives · 99,036 bars · 39,445 windows · **32,467 documented detections**
@@ -71,7 +96,7 @@ The same playbook is embedded in the terminal (DOCTRINE console) and rendered ro
 ## Restore path for the full Next.js app
 
 The full source tree is documented (path · size · sha256 prefix) in
-`WORKSPACE-MANIFEST.md` (chat bundle). Rebuilding `src/` from that manifest is a
-generator-level job: boot a fresh workspace, regenerate against the manifest hashes,
-then diff. The terminal is the operator-facing surface meanwhile — it needs no build,
-no install, and no admin to open.
+`WORKSPACE-MANIFEST.md` (chat bundle). Rebuilding `src/` from that manifest is a generator-level job:
+boot a fresh workspace, regenerate against the manifest hashes, then diff. The terminal
+in this repo is the operator-facing surface meanwhile — it needs no build, no install,
+and no admin to open.
