@@ -13,7 +13,7 @@ while IFS='|' read -r f want; do
   if [ "$got" = "$want" ]; then echo "OK       $f  $got"; else echo "DRIFT    $f  $got (expected $want)"; fail=1; fi
 done <<'EOF'
 MorryNet-Terminal-V94.0.html|d21da69a82041736
-morrynet-v94.0-classic-patterns-playbook.json|292256909594f549
+morrynet-v94.0-classic-patterns-playbook.json|fbe723a4fc7afe58
 EOF
 [ "$fail" = 0 ] && echo "INTEGRITY CLEAN — all bundle artifacts match the V94.0 report" || echo "INTEGRITY DRIFT DETECTED"
 exit $fail

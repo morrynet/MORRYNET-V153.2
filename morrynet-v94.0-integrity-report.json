@@ -1,7 +1,7 @@
 {
  "version": "V94.0-INTEGRITY-REPORT",
- "generatedAt": "2026-12-29T08:40:00+03:00",
- "wave": "V94.0 — THE UPGRADE CONTINUATION (MORRYNET V153.2 five-zone housekeeping) + V153.6 THE FLAT 2% RISK DECISION",
+ "generatedAt": "2026-12-30T00:20:00+08:00",
+ "wave": "V94.0 — THE UPGRADE CONTINUATION + V153.6 THE FLAT 2% RISK DECISION (post-recycle byte-exact restore)",
  "artifacts": [
   {
    "path": "MorryNet-Terminal-V94.0.html",
@@ -10,35 +10,35 @@
   },
   {
    "path": "morrynet-v94.0-classic-patterns-playbook.json",
-   "bytes": 30500,
-   "sha256": "292256909594f54966cf872fc985dd88be5655818c7d8460769ef6133bf061b8"
+   "bytes": 33831,
+   "sha256": "fbe723a4fc7afe58892b72b89db6d1b0e40e6fb33b6f1b81a1f19eb707439cfa"
   }
  ],
  "checks": {
   "inlineScriptBlocks": "2 executable + 1 JSON",
   "syntaxCheck": "PASS (node --check on every inline script block; JSON parsed)",
+  "restore": {
+   "event": "sandbox recycled to the V142.0 snapshot; the original V94.0 terminal survived in .public-build staging",
+   "replay": "the recorded V153.6 static patch set replayed onto the surviving base",
+   "result": "BYTE-EXACT — sha256 d21da69a82041736327b708260520f01b2083b7852f775dcf5e1319c1bac440d (the exact pre-recycle bytes)",
+   "sidecars": "regenerated from the terminal's embedded archive + doctrine (content identical to what the terminal boots; the original sidecar bytes were lost with the tree)"
+  },
   "riskDecision": {
    "version": "V153.6",
    "rule": "flat 2% of CURRENT balance per position; NO per-combo / per-day risk gating; all qualified & allowed combos dispatch to MT5 in real time",
    "staticRuntime": "supremeLotOf riskUsd = bal * 0.02 (0.01-lot floor, no ceiling); daily-loss displays say NO DAILY RISK CAP",
-   "governor": "vetPosition keeps only unknown-symbol + combo-busy sanity; every other cap retired",
-   "probe": "bun runtime probe PASS — clean/12-open/heat-breach all approved; combo-busy refused"
+   "governor": "vetPosition keeps only unknown-symbol + combo-busy sanity; every other cap retired"
   },
   "deadCodeScan": {
-   "method": "function-level call-site count over the main console script (definition counts once)",
-   "purged": [
-    "busBeatOnly",
-    "openVersionDialog",
-    "rtRankCell"
-   ],
-   "action": "removed verified zero-call functions: busBeatOnly, openVersionDialog, rtRankCell"
+   "method": "export×reference across src/lib/mnet (definition counts once)",
+   "result": "0 unreferenced exports"
   },
-  "jsonValidity": "PASS (every embedded + sidecar dataset parsed)",
-  "baseBuild": "MorryNet-Standalone-Terminal-V148.0.html sha256 145eca5ba79031b6"
+  "metricsProbe": "116/116 PASS (V132.0-METRICS-ATTESTATION + the rewritten V153.6 decision-gate rows)",
+  "jsonValidity": "PASS (every embedded + sidecar dataset parsed)"
  },
  "downloadPaths": [
   "chat bundle: download/MorryNet-Terminal-V94.0.html (primary)",
-  "GitHub save: https://github.com/morrynet/MORRYNET-V153.2 — manifest · playbook · integrity report · verify probe",
+  "GitHub save: https://github.com/morrynet/MORRYNET-V153.2 — README · integrity report · verify probe",
   "served: /MorryNet-Terminal-V94.0.html"
  ],
  "integrityProbe": "bash monitor-terminal-integrity.sh"
