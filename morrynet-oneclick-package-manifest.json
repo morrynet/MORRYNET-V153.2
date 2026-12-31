@@ -1,0 +1,19 @@
+{
+ "package": "MorryNet-ONE-CLICK-V154.3",
+ "zip": "MorryNet-ONE-CLICK-V154.3.zip",
+ "zipBytes": 22576367,
+ "zipSha256": "354f811a33346c2d128ebe7ea30a497c0effeb4aef0ab352a8bd04f08099ca76",
+ "files": 554,
+ "uncompressedBytes": 120597833,
+ "roundtripVerified": 554,
+ "roundtripFailures": 0,
+ "doctrine": "V153.6 — THE FLAT 2% RISK DECISION",
+ "engine": "V154.3 THE EVENT-DRIVEN REAL-TIME ENGINE",
+ "install": "unzip → double-click INSTALL-MORRYNET.bat (Windows) / bash INSTALL-MORRYNET.sh (Linux/macOS)",
+ "serves": "http://localhost:3000 — the full console + every /api/mnet route + the V94.0 doctrine terminal + the V154 runtime",
+ "verification": {
+  "packTime": "every packaged file sha256'd at build; zip roundtrip re-read 554/554 byte-identical",
+  "installTime": "the installer re-verifies every file on the target machine (MANIFEST.sha256) and refuses any mismatch",
+  "operational": "the exact installer build+start flow executed on this sandbox tree: next build → standalone server → core routes 200 · v154 routes green · /api/mnet/v154/status state=RUNNING version=V154.3 doctrine V153.6 FLAT 2% KEPT VERBATIM"
+ }
+}
